@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(pnpm --version)",
+      "Bash(mysql --version)",
+      "Bash(redis-cli --version)",
+      "Bash(pip install *)",
+      "Bash(cp \"E:\\\\43835\\\\Documents\\\\第五讲课后作业练习.docx\" /c/Users/43835/Desktop/乌冬/_doc_lecture5.docx)",
+      "Bash(cp \"E:\\\\43835\\\\Documents\\\\第六讲课前准备.docx\" /c/Users/43835/Desktop/乌冬/_doc_lecture6_pre.docx)",
+      "Bash(cp \"E:\\\\43835\\\\Documents\\\\第六讲课后练习.docx\" /c/Users/43835/Desktop/乌冬/_doc_lecture6_post.docx)",
+      "Bash(python3 -c \"from docx import Document; print\\('ok'\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"from docx import Document; print\\('docx available'\\)\")"
+    ]
+  }
+}
