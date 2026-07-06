@@ -11,7 +11,16 @@
       "Bash(cp \"E:\\\\43835\\\\Documents\\\\第六讲课后练习.docx\" /c/Users/43835/Desktop/乌冬/_doc_lecture6_post.docx)",
       "Bash(python3 -c \"from docx import Document; print\\('ok'\\)\")",
       "Bash(python3 -c ' *)",
-      "Bash(python3 -c \"from docx import Document; print\\('docx available'\\)\")"
+      "Bash(python3 -c \"from docx import Document; print\\('docx available'\\)\")",
+      "WebFetch(domain:commons.wikimedia.org)",
+      "Bash(curl -L -o \"miaozhai.jpg\" \"https://commons.wikimedia.org/wiki/Special:FilePath/Xijiang%20Miao%20Village.jpg?width=1200\")",
+      "Bash(curl -L -o \"festival-parade.jpg\" \"https://images.pexels.com/photos/30693454/pexels-photo-30693454.jpeg?auto=compress&cs=tinysrgb&w=1200\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(curl -L -o \"dragon-dance.jpg\" \"https://images.pexels.com/photos/30611962/pexels-photo-30611962.jpeg?auto=compress&cs=tinysrgb&w=1200\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(curl -L -o \"cultural-festival.jpg\" \"https://images.pexels.com/photos/36384069/pexels-photo-36384069.jpeg?auto=compress&cs=tinysrgb&w=1200\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(curl -L -o \"street-festival.jpg\" \"https://images.pexels.com/photos/35499784/pexels-photo-35499784.jpeg?auto=compress&cs=tinysrgb&w=1200\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(curl -L -o \"rice-terraces.jpg\" \"https://images.pexels.com/photos/2804994/pexels-photo-2804994.jpeg?auto=compress&cs=tinysrgb&w=1200\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(curl -L -o \"banner-hero.jpg\" \"https://images.pexels.com/photos/18083484/pexels-photo-18083484.jpeg?auto=compress&cs=tinysrgb&w=1200\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(curl -L -o \"mountain-landscape.jpg\" \"https://images.pexels.com/photos/1366919/pexels-photo-1366919.jpeg?auto=compress&cs=tinysrgb&w=1200\" -H \"User-Agent: Mozilla/5.0\")"
     ]
   }
 }
